@@ -1,10 +1,10 @@
 {
   "technopark": {
-    "mae": 0.0667,
-    "rmse": 0.0859
+    "mae": 0.0656,
+    "rmse": 0.086
   },
   "thampanoor": {
-    "mae": 0.0731,
-    "rmse": 0.0906
+    "mae": 0.0712,
+    "rmse": 0.0889
   }
 }
